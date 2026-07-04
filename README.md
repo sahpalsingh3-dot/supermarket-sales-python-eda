@@ -28,3 +28,9 @@ Supermarket Sales Dataset (originally sourced via Kaggle)
 1,000 rows covering Invoice ID, Branch, City, Customer type, Gender,
 Product line, Unit price, Quantity, Tax, Total, Date, Time, Payment method,
 Customer rating, and Gross income.
+## Dashboard Preview
+![Revenue by Branch](revenue_by_branch.png)
+![Revenue by Product](revenue_by_product.png)
+![Rating Distribution](rating_distribution.png)
+![Revenue by Day](revenue_by_day.png)
+![Payment Methods](payment_methods.png)
